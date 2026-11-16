@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="具身智能产品经理保姆级攻略：从机器人系统、VLA、数据闭环到产品定义、验收、商业化和求职作品集。">
+<meta name="theme-color" content="#101827">
+<title>具身智能产品经理保姆级攻略｜AI酋长Andy</title>
+<style>
+:root{--ink:#111827;--muted:#5b6472;--line:#e6e9ef;--paper:#f7f8fa;--accent:#2458d3;--dark:#101827;--soft:#edf2ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1120px;margin:auto;padding:0 24px}
+header{background:var(--dark);color:#fff;padding:18px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:750;letter-spacing:.03em}.navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}.navlinks a{color:#d9e2f2}
+.hero{background:linear-gradient(135deg,#101827 0%,#1a2d4b 60%,#263c61 100%);color:#fff;padding:76px 0 66px}.eyebrow{color:#b9c9e7;font-size:13px;letter-spacing:.14em;text-transform:uppercase}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.18;max-width:850px;margin:18px 0}.hero p{max-width:760px;color:#dbe4f2;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:11px 18px;border-radius:8px;background:#fff;color:#14213a;font-weight:700}.btn.secondary{background:transparent;color:#fff;border:1px solid #8393ad}.meta{color:#aab8cf;font-size:13px;margin-top:24px}
+section{padding:58px 0;border-bottom:1px solid var(--line)}h2{font-size:28px;line-height:1.3;margin:0 0 12px}h3{font-size:18px;margin:0 0 8px}.lead{color:var(--muted);max-width:780px;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 6px 24px rgba(16,24,39,.035)}.card p{color:var(--muted);margin:6px 0 0}.tag{display:inline-block;background:var(--soft);color:#2449a4;padding:3px 9px;border-radius:20px;font-size:12px;margin-bottom:10px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.step{border-left:3px solid var(--accent);padding:8px 14px;background:#fff;border-radius:0 10px 10px 0}.step b{display:block}.step span{font-size:14px;color:var(--muted)}
+.arch{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;overflow:auto}.arch pre{font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:#23314a;margin:0}
+.modules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.module{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px}.num{font-size:13px;color:#63718a;font-weight:800}.module p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.callout{padding:20px 22px;border:1px solid #d7dfed;border-radius:12px;background:#fff;color:#354052}footer{padding:42px 0;background:#101827;color:#c6d0df}footer a{color:#fff}.small{font-size:13px;color:#7d8797}
+@media(max-width:760px){.wrap{padding:0 18px}.nav{align-items:flex-start;flex-direction:column}.hero{padding:54px 0}.grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.modules{grid-template-columns:1fr}section{padding:42px 0}h2{font-size:24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand">AI酋长Andy · OPEN PLAYBOOK</div><nav class="navlinks"><a href="#roles">岗位地图</a><a href="#system">系统架构</a><a href="#roadmap">30天路线</a><a href="#modules">学习模块</a><a href="#templates">实战模板</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Embodied AI Product Manager Playbook · 2026</div>
+<h1>具身智能产品经理<br>保姆级攻略</h1>
+<p>从看懂机器人，到定义产品、验证能力、做出作品集。用产品经理能理解的方式，系统学习机器人本体、AI 模型、数据闭环、仿真、场景交付与商业化。</p>
+<div class="actions"><a class="btn" href="docs/00-start-here.html">从零开始学习</a><a class="btn secondary" href="assets/embodied-ai-product-manager-playbook.pdf">阅读 PDF</a><a class="btn secondary" href="https://github.com/AIPMAndy/embodied-ai-product-manager-guide">GitHub 仓库</a></div>
+<div class="meta">免费开源学习资料 · 不要求先购买机器人 · 教学案例明确标注 · 不承诺录用结果</div>
+</div></div>
+<section id="roles"><div class="wrap"><h2>先选岗位，再补能力</h2><p class="lead">“机器人产品经理”不是一个单一岗位。不同团队可能需要你负责本体、具身大脑、数据平台、行业方案或开发者生态。</p>
+<div class="grid">
+<div class="card"><span class="tag">硬件与本体</span><h3>机器人本体产品经理</h3><p>机械结构、关节、传感器、算力、成本、可靠性与量产。</p></div>
+<div class="card"><span class="tag">AI 与模型</span><h3>具身大脑产品经理</h3><p>感知、任务规划、操作能力、VLA、技能库、模型评测。</p></div>
+<div class="card"><span class="tag">数据基础设施</span><h3>数据 / 遥操作平台 PM</h3><p>示教采集、数据清洗、标注、训练、评测与部署工作流。</p></div>
+<div class="card"><span class="tag">行业落地</span><h3>机器人解决方案 PM</h3><p>仓储、制造、酒店、零售等场景，负责 POC、集成、验收和 ROI。</p></div>
+<div class="card"><span class="tag">软件平台</span><h3>开发者平台 PM</h3><p>ROS 2、SDK、中间件、仿真工具、设备接入和开发者体验。</p></div>
+<div class="card"><span class="tag">核心原则</span><h3>不做名词搬运工</h3><p>把业务目标翻译成任务、能力、指标、风险和可验证的交付。</p></div>
+</div></div></section>
+<section id="system"><div class="wrap"><h2>先看懂机器人如何工作</h2><p class="lead">产品经理不必亲自实现每个算法，但必须能解释模块关系、输入输出、失败路径和验收方法。</p>
+<div class="arch"><pre>用户任务 / 上层业务系统
+          ↓
+任务理解与任务规划
+          ↓
+技能 / 行为编排
+          ↓
+运动规划与轨迹生成
+          ↓
+底层控制器与执行器 → 机器人动作
+          ↑                     ↓
+状态估计 / 世界状态 ← 传感器观察
+
+独立安全机制贯穿全链路：急停、限速、保护区、故障检测、人工接管
+数据闭环贯穿全生命周期：采集 → 清洗 → 训练 → 评测 → 部署 → 反馈</pre></div></div></section>
+<section id="roadmap"><div class="wrap"><h2>30 天学习路线</h2><p class="lead">每一周都要有一个可检查的交付物，而不是只收藏文章。</p>
+<div class="steps">
+<div class="step"><b>第 1 周｜建立地图</b><span>机器人类型、系统架构、传感器、ROS 2。交付：系统图与术语卡。</span></div>
+<div class="step"><b>第 2 周｜理解智能</b><span>感知、规划、控制、模仿学习、强化学习、VLA。交付：能力边界分析。</span></div>
+<div class="step"><b>第 3 周｜做产品</b><span>场景调研、任务拆解、PRD、数据闭环、仿真。交付：PRD 与评测方案。</span></div>
+<div class="step"><b>第 4 周｜证明能力</b><span>安全、交付、ROI、作品集、JD 和面试。交付：完整项目作品集。</span></div>
+</div></div></section>
+<section id="modules"><div class="wrap"><h2>完整学习模块</h2><p class="lead">按顺序学习，也可以直接跳到当前最需要的模块。</p><div class="modules">
+<div class="module"><span class="num">00</span><div><h3><a href="docs/00-start-here.html">新手先读：学习路线</a></h3><p>30 分钟建立全局认知，选定目标岗位。</p></div></div>
+<div class="module"><span class="num">01</span><div><h3><a href="docs/01-role-map.html">岗位地图</a></h3><p>五类岗位、能力矩阵、JD 关键词。</p></div></div>
+<div class="module"><span class="num">02</span><div><h3><a href="docs/02-robotics-101.html">机器人基础</a></h3><p>本体、自由度、负载、工作空间和关键参数。</p></div></div>
+<div class="module"><span class="num">03</span><div><h3><a href="docs/03-system-architecture.html">系统架构</a></h3><p>感知、规划、控制、ROS 2 和接口语言。</p></div></div>
+<div class="module"><span class="num">04</span><div><h3><a href="docs/04-body-and-sensors.html">本体与传感器</a></h3><p>执行器、相机、LiDAR、IMU、力和触觉。</p></div></div>
+<div class="module"><span class="num">05</span><div><h3><a href="docs/05-robot-intelligence.html">机器人智能</a></h3><p>VLM、VLA、模仿学习、强化学习与策略。</p></div></div>
+<div class="module"><span class="num">06</span><div><h3><a href="docs/06-data-loop.html">数据闭环</a></h3><p>遥操作、采集、数据质量、训练和部署。</p></div></div>
+<div class="module"><span class="num">07</span><div><h3><a href="docs/07-simulation-sim2real.html">仿真与 Sim-to-Real</a></h3><p>仿真验证、域随机化和真实部署差距。</p></div></div>
+<div class="module"><span class="num">08</span><div><h3><a href="docs/08-product-method.html">产品方法</a></h3><p>从业务需求到任务边界、能力和验收。</p></div></div>
+<div class="module"><span class="num">09</span><div><h3><a href="docs/09-scenario-design.html">场景设计</a></h3><p>仓储、制造、酒店、零售和巡检任务。</p></div></div>
+<div class="module"><span class="num">10</span><div><h3><a href="docs/10-metrics-and-acceptance.html">指标与验收</a></h3><p>成功率、人工介入率、耗时、可用率与成本。</p></div></div>
+<div class="module"><span class="num">11</span><div><h3><a href="docs/11-safety-and-compliance.html">安全与合规</a></h3><p>风险分析、急停、保护区与标准适用范围。</p></div></div>
+<div class="module"><span class="num">12</span><div><h3><a href="docs/12-commercialization.html">商业化</a></h3><p>POC、部署、运维、ROI 与规模化。</p></div></div>
+<div class="module"><span class="num">13</span><div><h3><a href="docs/13-career-transition.html">求职转型</a></h3><p>能力证据、简历、作品集和 JD 匹配。</p></div></div>
+<div class="module"><span class="num">14</span><div><h3><a href="docs/14-capstone.html">作品集项目</a></h3><p>完成一套仓储拣选工作站产品方案。</p></div></div>
+<div class="module"><span class="num">15</span><div><h3><a href="docs/15-interview-bank.html">面试题库</a></h3><p>40 道问题与结构化回答框架。</p></div></div>
+<div class="module"><span class="num">16</span><div><h3><a href="docs/16-glossary.html">术语表</a></h3><p>建立机器人产品经理的共同语言。</p></div></div>
+</div></div></section>
+<section id="templates"><div class="wrap"><h2>可直接复制的实战模板</h2><p class="lead">把学习转化成作品，而不是停留在知识点。</p><div class="grid">
+<div class="card"><h3><a href="templates/scene-research.html">场景调研</a></h3><p>访谈、流程、痛点、现场约束与待验证假设。</p></div>
+<div class="card"><h3><a href="templates/task-breakdown.html">任务拆解</a></h3><p>输入、输出、子任务、能力映射与异常路径。</p></div>
+<div class="card"><h3><a href="templates/robot-prd.html">机器人 PRD</a></h3><p>需求、系统方案、指标、验收与运维。</p></div>
+<div class="card"><h3><a href="templates/evaluation-plan.html">评测与验收</a></h3><p>测试条件、指标口径、测试用例与失败分类。</p></div>
+<div class="card"><h3><a href="templates/data-spec.html">数据采集规格</a></h3><p>视频、状态、动作、时间戳和数据治理。</p></div>
+<div class="card"><h3><a href="templates/pilot-roi.html">POC 与 ROI</a></h3><p>客户基线、投入、收益、通过条件和止损条件。</p></div>
+</div></div></section>
+<section><div class="wrap"><h2>不买机器人，也能开始</h2><p class="lead">先从公开数据和仿真学习，不要把购买硬件当作入门门槛。</p><div class="callout">
+<p><b>LeRobot：</b>查看公开数据集、数据可视化、模仿学习教程和仿真路径。<a href="https://huggingface.co/docs/lerobot/main/index">官方文档</a></p>
+<p><b>Isaac Lab：</b>学习机器人策略训练、仿真环境与评估工作流。<a href="https://developer.nvidia.com/isaac/lab">官方入口</a></p>
+<p><b>ROS 2：</b>理解机器人软件模块如何通信。<a href="https://docs.ros.org/en/rolling/">官方文档</a></p>
+<p><b>Open X-Embodiment：</b>了解跨机器人形态的数据集与机器人学习研究。<a href="https://deepmind.google/blog/scaling-up-learning-across-many-different-robot-types/">研究介绍</a></p>
+</div></div></section>
+<section><div class="wrap"><h2>资料边界与作者</h2><p class="lead">本项目从 AI 产品化和产品管理视角整理具身智能学习路径，不替代机器人研发、安全工程或法规专业人员的判断。教学示例不代表真实客户项目。</p><div class="callout">
+<p><b>AI 酋长 Andy</b>｜前腾讯、百度 AI 产品专家｜前大模型公司 VP｜AI 产品化与商业化实践者</p>
+<p>GitHub：<a href="https://github.com/AIPMAndy">@AIPMAndy</a> · 个人官网：<a href="https://metaver.vip/">metaver.vip</a> · 公司官网：<a href="https://www.a6no1.cn/">a6no1.cn</a> · 微信：<b>AIPMAndy</b></p>
+<p>开源资料可独立使用。需要结合个人经历做岗位定位、作品集或求职诊断，可通过微信联系；不承诺录用结果。</p>
+<p><a href="sources/market-jd-snapshot.html">招聘 JD 样本</a> · <a href="sources/technical-resources.html">技术与标准来源</a> · <a href="ROADMAP.html">项目路线图</a> · <a href="CONTRIBUTING.html">贡献指南</a></p>
+</div></div></section>
+</main>
+<footer><div class="wrap"><b>具身智能产品经理保姆级攻略</b><p>把机器人能力翻译成产品价值，把产品目标变成可验证的结果。</p><p class="small">© 2026 AIPMAndy · 教学内容 CC BY 4.0 · 网站代码 MIT</p></div></footer>
+</body></html>
