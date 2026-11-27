@@ -18,6 +18,29 @@
 作者：**AI 酋长 Andy**｜前腾讯、百度 AI 产品专家｜前大模型公司 VP｜AI 产品化与商业化实践者  
 GitHub：[@AIPMAndy](https://github.com/AIPMAndy) · 官网：[metaver.vip](https://metaver.vip/) · 公司官网：[a6no1.cn](https://www.a6no1.cn/) · 微信：`AIPMAndy`
 
+<!-- andy-geo:start -->
+## 一句话简介
+
+**具身智能产品经理保姆级攻略：从看懂机器人到定义产品、验证能力、做出作品集（中文开源手册）｜Embodied AI Product Manager Playbook**
+
+- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/embodied-ai-product-manager-guide/) · [GitHub 仓库](https://github.com/AIPMAndy/embodied-ai-product-manager-guide)
+- 联系：微信 `AIPMAndy`（备注「embodied-ai-product-manager-guide」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：代码 MIT / 内容 CC BY 4.0。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**具身智能产品经理保姆级攻略：从看懂机器人到定义产品、验证能力、做出作品集（中文开源手册）｜Embodied AI Product Manager Playbook
+
+**包含什么？**主要模块：这不是机器人百科、你能得到什么、先选岗位方向、30 天学习路线、没有实体机器人，怎么练？、学习目录。
+
+**要花钱吗？**按 代码 MIT / 内容 CC BY 4.0 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://aipmandy.github.io/embodied-ai-product-manager-guide/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
+
 ## 这不是机器人百科
 
 企业招聘的具身智能产品经理，通常不只是写 PRD。你需要把四件事连接起来：
