@@ -1,2 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/CONTRIBUTING.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/ROADMAP.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/00-start-here.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/01-role-map.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/02-robotics-101.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/03-system-architecture.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/04-body-and-sensors.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/05-robot-intelligence.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/06-data-loop.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/07-simulation-sim2real.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/08-product-method.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/09-scenario-design.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/10-metrics-and-acceptance.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/11-safety-and-compliance.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/12-commercialization.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/13-career-transition.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/14-capstone.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/15-interview-bank.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/16-glossary.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/sources/market-jd-snapshot.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/sources/technical-resources.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/data-spec.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/evaluation-plan.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/failure-review.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/job-fit-scorecard.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/pilot-roi.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/robot-prd.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/scene-research.html</loc></url>
+<url><loc>https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/task-breakdown.html</loc></url>
+</urlset>

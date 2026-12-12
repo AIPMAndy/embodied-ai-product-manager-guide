@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="具身智能产品经理保姆级攻略：从机器人系统、VLA、数据闭环到产品定义、验收、商业化与求职作品集，中文开源手册，附模板与练习。">
-<meta name="theme-color" content="#101827">
+<meta name="theme-color" content="#172324">
 <title>具身智能产品经理保姆级攻略｜AI酋长Andy</title>
 <style>
 :root{--ink:#111827;--muted:#5b6472;--line:#e6e9ef;--paper:#f7f8fa;--accent:#2458d3;--dark:#101827;--soft:#edf2ff}
@@ -19,29 +19,58 @@ section{padding:58px 0;border-bottom:1px solid var(--line)}h2{font-size:28px;lin
 .callout{padding:20px 22px;border:1px solid #d7dfed;border-radius:12px;background:#fff;color:#354052}footer{padding:42px 0;background:#101827;color:#c6d0df}footer a{color:#fff}.small{font-size:13px;color:#7d8797}
 @media(max-width:760px){.wrap{padding:0 18px}.nav{align-items:flex-start;flex-direction:column}.hero{padding:54px 0}.grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.modules{grid-template-columns:1fr}section{padding:42px 0}h2{font-size:24px}}
 </style>
-<link rel="canonical" href="https://aipmandy.github.io/embodied-ai-product-manager-guide/"><meta property="og:title" content="具身智能产品经理保姆级攻略｜AI酋长Andy"><meta property="og:description" content="具身智能产品经理保姆级攻略：从机器人系统、VLA、数据闭环到产品定义、验收、商业化与求职作品集，中文开源手册，附模板与练习。"><meta property="og:type" content="website"><meta property="og:url" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/embodied-ai-product-manager-guide/#website","name":"具身智能产品经理保姆级攻略｜AI酋长Andy","url":"https://aipmandy.github.io/embodied-ai-product-manager-guide/","inLanguage":"zh-CN","publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/embodied-ai-product-manager-guide/#webpage","name":"具身智能产品经理保姆级攻略｜AI酋长Andy","url":"https://aipmandy.github.io/embodied-ai-product-manager-guide/","description":"具身智能产品经理保姆级攻略：从机器人系统、VLA、数据闭环到产品定义、验收、商业化和求职作品集。","inLanguage":"zh-CN","isPartOf":{"@id":"https://aipmandy.github.io/embodied-ai-product-manager-guide/#website"},"author":{"@id":"https://metaver.vip/#person"}}]}</script><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/embodied-ai-product-manager-guide/llms.txt" title="llms.txt">
-</head>
-<body>
-<header><div class="wrap nav"><div class="brand">AI酋长Andy · OPEN PLAYBOOK</div><nav class="navlinks"><a href="#roles">岗位地图</a><a href="#system">系统架构</a><a href="#roadmap">30天路线</a><a href="#modules">学习模块</a><a href="#templates">实战模板</a></nav></div></header>
-<main>
-<div class="hero"><div class="wrap">
-<div class="eyebrow">Embodied AI Product Manager Playbook · 2026</div>
-<h1>具身智能产品经理<br>保姆级攻略</h1>
-<p>从看懂机器人，到定义产品、验证能力、做出作品集。用产品经理能理解的方式，系统学习机器人本体、AI 模型、数据闭环、仿真、场景交付与商业化。</p>
-<div class="actions"><a class="btn" href="docs/00-start-here.html">从零开始学习</a><a class="btn secondary" href="assets/embodied-ai-product-manager-playbook.pdf">阅读 PDF</a><a class="btn secondary" href="https://github.com/AIPMAndy/embodied-ai-product-manager-guide">GitHub 仓库</a></div>
-<div class="meta">免费开源学习资料 · 不要求先购买机器人 · 教学案例明确标注 · 不承诺录用结果</div>
-</div></div>
-<section id="roles"><div class="wrap"><h2>先选岗位，再补能力</h2><p class="lead">“机器人产品经理”不是一个单一岗位。不同团队可能需要你负责本体、具身大脑、数据平台、行业方案或开发者生态。</p>
+<link rel="canonical" href="https://aipmandy.github.io/embodied-ai-product-manager-guide/"><meta property="og:title" content="具身智能产品经理保姆级攻略｜AI酋长Andy"><meta property="og:description" content="具身智能产品经理保姆级攻略：从机器人系统、VLA、数据闭环到产品定义、验收、商业化与求职作品集，中文开源手册，附模板与练习。"><meta property="og:type" content="website"><meta property="og:url" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/embodied-ai-product-manager-guide/#website","name":"具身智能产品经理保姆级攻略｜AI酋长Andy","url":"https://aipmandy.github.io/embodied-ai-product-manager-guide/","inLanguage":"zh-CN","publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/embodied-ai-product-manager-guide/#webpage","name":"具身智能产品经理保姆级攻略｜AI酋长Andy","url":"https://aipmandy.github.io/embodied-ai-product-manager-guide/","description":"具身智能产品经理保姆级攻略：从机器人系统、VLA、数据闭环到产品定义、验收、商业化和求职作品集。","inLanguage":"zh-CN","isPartOf":{"@id":"https://aipmandy.github.io/embodied-ai-product-manager-guide/#website"},"author":{"@id":"https://metaver.vip/#person"}}]}</script><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/embodied-ai-product-manager-guide/llms.txt" title="llms.txt">
+<meta property="og:image:alt" content="具身智能产品课 · Robotics PM"><meta name="twitter:image:alt" content="具身智能产品课 · Robotics PM"><link rel="stylesheet" href="assets/field.css"><script defer src="assets/field.js"></script><meta property="og:image" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/assets/social-preview.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/assets/social-preview.png"></head>
+<body><a class="jump" href="#main"><span data-en="Skip to content">跳到正文</span></a>
+<header id="deskbar"><div class="bar-line"><a class="wordmark" href="index.html"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M8 4l9 5v5"/></svg><span data-en="Robotics PM">具身智能产品课</span></a>
+<nav id="route-menu" aria-label="主导航"><a href="#roles"><span data-en="Roles">选岗位</span></a><a href="#system"><span data-en="Systems">看架构</span></a><a href="#roadmap"><span data-en="30 days">30 天路线</span></a><a href="#modules"><span data-en="Lessons">课程</span></a><a href="#templates"><span data-en="Templates">实战模板</span></a></nav>
+<div class="bar-tools"><button type="button" class="locale" lang="en" data-locale>EN</button><button type="button" data-id class="wechat"><span data-en="WeChat">微信</span> <b>AIPMAndy</b><svg width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" fill="none" aria-hidden="true"><rect x="6" y="5" width="8" height="9" rx="1.4"/><path d="M4 11H2V2h8v1"/></svg></button>
+<button class="drawer toggle" aria-controls="route-menu" aria-expanded="false" aria-label="菜单" type="button"><svg width="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 6h18M1 14h18"/></svg></button></div></div></header>
+<main id="main">
+<section class="front bench"><div class="bench-in">
+<div class="bot-head"><div class="code">EMBODIED AI / <span data-en="PICKING STATION">拣选工作站</span></div>
+<h1><span data-en="Robotics for">具身智能</span><br><span data-en="product managers">产品经理</span></h1>
+<p><span data-en="Start with a single warehouse pick. Choose a step to see what to ask and how to verify it.">从仓库里一次抓取开始。选一个环节，看产品经理该问什么、怎么验收。</span></p>
+<div class="picker "><button type="button" data-pick="see" aria-pressed="true"><span data-en="01 Sense">01 感知</span></button><button type="button" data-pick="plan" aria-pressed="false"><span data-en="02 Plan">02 规划</span></button><button type="button" data-pick="act" aria-pressed="false"><span data-en="03 Act">03 执行</span></button></div></div>
+<div class="diagram"><svg class="arm" viewBox="0 0 570 415" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<linearGradient id="steel"><stop stop-color="#69767c"/><stop offset=".5" stop-color="#dfe6e5"/><stop offset="1" stop-color="#788484"/></linearGradient>
+<linearGradient id="ceramic" x1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".58" stop-color="#d9dcda"/><stop offset="1" stop-color="#939e9d"/></linearGradient>
+<linearGradient id="paint"><stop stop-color="#b44107"/><stop offset=".3" stop-color="#ff892f"/><stop offset="1" stop-color="#ec5512"/></linearGradient>
+<g id="bearing" stroke="#20292c" stroke-width="2"><circle r="36" fill="url(#ceramic)"/><circle r="26" fill="#333e42"/><circle r="18" fill="#f87529"/><circle r="10" fill="url(#steel)"/><circle cy="-31" r="2"/><circle cx="31" r="2"/><circle cy="31" r="2"/><circle cx="-31" r="2"/></g></defs>
+<g stroke="#677577" stroke-width="1" fill="none"><path d="M34 355h505M62 50h450M62 42v16M512 42v16M74 342V70M65 70h18M65 342h18" stroke-dasharray="2 4"/><ellipse cx="268" cy="345" rx="234" ry="39" stroke-dasharray="3 7"/></g>
+<ellipse cx="170" cy="351" rx="114" ry="14" fill="#141719" opacity=".9"/>
+<g stroke="#222a2c" stroke-width="2">
+<path d="M98 323q74-22 145 0v24q-75 25-145 0z" fill="url(#steel)"/><path d="M98 326q72-21 145 0-71 23-145 0" fill="#687779"/>
+<path d="M119 274q51-22 102 0l7 49q-54 18-116 0z" fill="url(#paint)"/><path d="M119 286q48 12 102 0" fill="none"/>
+<path d="M147 269C73 117 149 57 223 84S372 56 421 147" stroke="#111719" stroke-width="11" fill="none"/>
+<path d="M147 269C73 117 149 57 223 84S372 56 421 147" stroke="#778582" stroke-width="2" fill="none"/>
+<path d="M135 261l64-164 57 24-49 158-45 15z" fill="url(#ceramic)"/><path d="M163 233l48-105 21 7-43 108z" fill="#f16f27"/>
+<path d="M231 86l183 37 16 44-18 20-198-40z" fill="url(#ceramic)"/>
+<path d="M250 112l145 31-5 17-145-30z" fill="#2d393c"/>
+<path d="M387 159v66h61v-68z" fill="url(#steel)"/><path d="M385 201h64v28h-64z" fill="url(#paint)"/>
+<path d="M398 229v14h40v-14M404 244l-20 16v29h13v-22l17-14h8l16 14v22h12v-29l-19-16" fill="url(#ceramic)"/>
+<rect x="451" y="178" width="36" height="42" rx="7" fill="#131b20"/><circle cx="469" cy="199" r="11" fill="#8da9aa"/><circle cx="469" cy="199" r="6" fill="#162926"/>
+<path d="M395 303l24-11 26 11v35l-26 11-24-11z" fill="#ffc46d"/><path d="M395 303l24 10 26-10v35l-26 11v-36" fill="#e07a2e"/></g>
+<use href="#bearing" x="170" y="265"/><use href="#bearing" x="225" y="115"/><use href="#bearing" x="417" y="154"/>
+<g fill="none" stroke="#85fcda" stroke-width="1.5"><path class="beam" d="M469 220l-90 122h84z" fill="#76ffd0" fill-opacity=".22" stroke-dasharray="6 4"/><path class="path" d="M415 294q-54-132-123 1" stroke-width="3" stroke-dasharray="7 6"/><rect class="target" x="378" y="279" width="80" height="80" rx="8" stroke-width="3"/></g>
+<g font-family="Menlo,monospace" font-size="14" text-anchor="middle" font-weight="bold" fill="#121a1c">
+<g class="pin-see"><circle cx="508" cy="199" r="17" fill="#84fcda"/><text x="508" y="204">01</text></g>
+<g class="pin-plan"><circle cx="298" cy="86" r="17" fill="#84fcda"/><text x="298" y="91">02</text></g>
+<g class="pin-act"><circle cx="357" cy="275" r="17" fill="#84fcda"/><text x="357" y="280">03</text></g></g>
+</svg><div class="code"><span>FIG. 01</span><span data-en="Illustrative model">教学示意图</span></div></div>
+<div class="questions" aria-live="polite"><div data-panel="see"><h2 data-en="Where is the box?">箱子在哪儿？</h2><p data-en="Mark camera blind spots. Design one test for occlusion and another for glare.">标出相机看不到的区域，给遮挡和反光各设计一组测试。</p><a class="" href="docs/04-body-and-sensors.html"><span data-en="Body and sensors">本体与传感器</span><span aria-hidden="true"> ↗</span></a></div><div data-panel="plan" hidden><h2 data-en="What should it pick first?">先拿哪一件？</h2><p data-en="Break picking into steps and specify what should happen when an item is missing.">把拣选任务拆成步骤，说明目标缺失时该如何处理。</p><a class="" href="docs/05-robot-intelligence.html"><span data-en="Robot intelligence">机器人智能</span><span aria-hidden="true"> ↗</span></a></div><div data-panel="act" hidden><h2 data-en="What counts as a good pick?">怎样才算成功？</h2><p data-en="Define a successful pick, placement and damage check. Count every manual intervention.">定义抓取、放置和损伤的判定标准，记录人工介入次数。</p><a class="" href="docs/10-metrics-and-acceptance.html"><span data-en="Acceptance criteria">指标与验收</span><span aria-hidden="true"> ↗</span></a></div></div>
+<div class="links"><a class="go" href="docs/00-start-here.html"><span data-en="Start here">从零开始</span><span aria-hidden="true"> ↗</span></a><a class="" href="assets/embodied-ai-product-manager-playbook.pdf"><span data-en="Read PDF">阅读 PDF</span><span aria-hidden="true"> ↗</span></a><button type="button" class="pass" data-pass><svg viewBox="0 0 24 24" width="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14l6-6M14 13l3-3a4 4 0 1 0-6-6L8 7M10 11l-3 3a4 4 0 1 0 6 6l3-3"/></svg><span data-en="Share module">分享模块</span></button></div></div></section><section id="roles"><div class="wrap"><h2>同一台机器人，五种产品岗位</h2><p class="lead">“机器人产品经理”不是一个单一岗位。不同团队可能需要你负责本体、具身大脑、数据平台、行业方案或开发者生态。</p>
 <div class="grid">
 <div class="card"><span class="tag">硬件与本体</span><h3>机器人本体产品经理</h3><p>机械结构、关节、传感器、算力、成本、可靠性与量产。</p></div>
 <div class="card"><span class="tag">AI 与模型</span><h3>具身大脑产品经理</h3><p>感知、任务规划、操作能力、VLA、技能库、模型评测。</p></div>
 <div class="card"><span class="tag">数据基础设施</span><h3>数据 / 遥操作平台 PM</h3><p>示教采集、数据清洗、标注、训练、评测与部署工作流。</p></div>
 <div class="card"><span class="tag">行业落地</span><h3>机器人解决方案 PM</h3><p>仓储、制造、酒店、零售等场景，负责 POC、集成、验收和 ROI。</p></div>
 <div class="card"><span class="tag">软件平台</span><h3>开发者平台 PM</h3><p>ROS 2、SDK、中间件、仿真工具、设备接入和开发者体验。</p></div>
-<div class="card"><span class="tag">核心原则</span><h3>不做名词搬运工</h3><p>把业务目标翻译成任务、能力、指标、风险和可验证的交付。</p></div>
+<div class="card"><span class="tag">核心原则</span><h3>先写验收条件</h3><p>把业务目标翻译成任务、能力、指标、风险和可验证的交付。</p></div>
 </div></div></section>
 <section id="system"><div class="wrap"><h2>先看懂机器人如何工作</h2><p class="lead">产品经理不必亲自实现每个算法，但必须能解释模块关系、输入输出、失败路径和验收方法。</p>
-<div class="arch"><pre>用户任务 / 上层业务系统
+<div class="arch"><pre lang="zh-CN">用户任务 / 上层业务系统
           ↓
 任务理解与任务规划
           ↓
@@ -81,7 +110,7 @@ section{padding:58px 0;border-bottom:1px solid var(--line)}h2{font-size:28px;lin
 <div class="module"><span class="num">15</span><div><h3><a href="docs/15-interview-bank.html">面试题库</a></h3><p>40 道问题与结构化回答框架。</p></div></div>
 <div class="module"><span class="num">16</span><div><h3><a href="docs/16-glossary.html">术语表</a></h3><p>建立机器人产品经理的共同语言。</p></div></div>
 </div></div></section>
-<section id="templates"><div class="wrap"><h2>可直接复制的实战模板</h2><p class="lead">把学习转化成作品，而不是停留在知识点。</p><div class="grid">
+<section id="templates"><div class="wrap"><h2>可直接复制的实战模板</h2><p class="lead">选一份模板，用自己的场景填一遍。</p><div class="grid">
 <div class="card"><h3><a href="templates/scene-research.html">场景调研</a></h3><p>访谈、流程、痛点、现场约束与待验证假设。</p></div>
 <div class="card"><h3><a href="templates/task-breakdown.html">任务拆解</a></h3><p>输入、输出、子任务、能力映射与异常路径。</p></div>
 <div class="card"><h3><a href="templates/robot-prd.html">机器人 PRD</a></h3><p>需求、系统方案、指标、验收与运维。</p></div>
@@ -101,6 +130,9 @@ section{padding:58px 0;border-bottom:1px solid var(--line)}h2{font-size:28px;lin
 <p>开源资料可独立使用。需要结合个人经历做岗位定位、作品集或求职诊断，可通过微信联系；不承诺录用结果。</p>
 <p><a href="sources/market-jd-snapshot.html">招聘 JD 样本</a> · <a href="sources/technical-resources.html">技术与标准来源</a> · <a href="ROADMAP.html">项目路线图</a> · <a href="CONTRIBUTING.html">贡献指南</a></p>
 </div></div></section>
-</main>
+<div class="byline"><div><strong data-en="By Andy">作者 Andy</strong><button data-id type="button"><span data-en="Copy WeChat">复制微信</span> <b>AIPMAndy</b></button></div>
+<div><a href="https://metaver.vip/"><span data-en="Personal site">个人官网</span> ↗</a><a href="https://www.a6no1.cn/"><span data-en="Company site">公司官网</span> ↗</a><a href="https://x.com/AIPMAndy">X @AIPMAndy ↗</a><a href="https://github.com/AIPMAndy/embodied-ai-product-manager-guide">GitHub ↗</a></div></div>
+<div id="notice-line" aria-live="polite" role="status"></div>
+<dialog id="manual"><form method="dialog"><label><span></span><input type="text" readonly></label><button value="close"><span data-en="Close">关闭</span></button></form></dialog></main>
 <footer><div class="wrap"><b>具身智能产品经理保姆级攻略</b><p>把机器人能力翻译成产品价值，把产品目标变成可验证的结果。</p><p class="small">© 2026 AIPMAndy · 教学内容 CC BY 4.0 · 网站代码 MIT</p></div></footer>
 </body></html>
