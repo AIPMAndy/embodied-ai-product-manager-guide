@@ -20,7 +20,7 @@ section{padding:58px 0;border-bottom:1px solid var(--line)}h2{font-size:28px;lin
 @media(max-width:760px){.wrap{padding:0 18px}.nav{align-items:flex-start;flex-direction:column}.hero{padding:54px 0}.grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.modules{grid-template-columns:1fr}section{padding:42px 0}h2{font-size:24px}}
 </style>
 <link rel="canonical" href="https://aipmandy.github.io/embodied-ai-product-manager-guide/"><meta property="og:title" content="具身智能产品经理保姆级攻略｜AI酋长Andy"><meta property="og:description" content="具身智能产品经理保姆级攻略：从机器人系统、VLA、数据闭环到产品定义、验收、商业化与求职作品集，中文开源手册，附模板与练习。"><meta property="og:type" content="website"><meta property="og:url" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/embodied-ai-product-manager-guide/#website","name":"具身智能产品经理保姆级攻略｜AI酋长Andy","url":"https://aipmandy.github.io/embodied-ai-product-manager-guide/","inLanguage":"zh-CN","publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/embodied-ai-product-manager-guide/#webpage","name":"具身智能产品经理保姆级攻略｜AI酋长Andy","url":"https://aipmandy.github.io/embodied-ai-product-manager-guide/","description":"具身智能产品经理保姆级攻略：从机器人系统、VLA、数据闭环到产品定义、验收、商业化和求职作品集。","inLanguage":"zh-CN","isPartOf":{"@id":"https://aipmandy.github.io/embodied-ai-product-manager-guide/#website"},"author":{"@id":"https://metaver.vip/#person"}}]}</script><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/embodied-ai-product-manager-guide/llms.txt" title="llms.txt">
-<meta property="og:image:alt" content="具身智能产品课 · Robotics PM"><meta name="twitter:image:alt" content="具身智能产品课 · Robotics PM"><link rel="stylesheet" href="assets/field.css"><script defer src="assets/field.js"></script><meta property="og:image" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/assets/social-preview.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/assets/social-preview.png"></head>
+<meta property="og:image:alt" content="具身智能产品课 · Robotics PM"><meta name="twitter:image:alt" content="具身智能产品课 · Robotics PM"><link rel="stylesheet" href="assets/field.css"><script defer fetchpriority="high" blocking="render" src="assets/field.js"></script><meta property="og:image" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/assets/social-preview.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/assets/social-preview.png"><link rel="help" href="for-agents.html" title="只读示例与来源"><link rel="stylesheet" href="example-note.css"></head>
 <body><a class="jump" href="#main"><span data-en="Skip to content">跳到正文</span></a>
 <header id="deskbar"><div class="bar-line"><a class="wordmark" href="index.html"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M8 4l9 5v5"/></svg><span data-en="Robotics PM">具身智能产品课</span></a>
 <nav id="route-menu" aria-label="主导航"><a href="#roles"><span data-en="Roles">选岗位</span></a><a href="#system"><span data-en="Systems">看架构</span></a><a href="#roadmap"><span data-en="30 days">30 天路线</span></a><a href="#modules"><span data-en="Lessons">课程</span></a><a href="#templates"><span data-en="Templates">实战模板</span></a></nav>
@@ -28,8 +28,8 @@ section{padding:58px 0;border-bottom:1px solid var(--line)}h2{font-size:28px;lin
 <button class="drawer toggle" aria-controls="route-menu" aria-expanded="false" aria-label="菜单" type="button"><svg width="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 6h18M1 14h18"/></svg></button></div></div></header>
 <main id="main">
 <section class="front bench"><div class="bench-in">
-<div class="bot-head"><div class="code">EMBODIED AI / <span data-en="PICKING STATION">拣选工作站</span></div>
-<h1><span data-en="Robotics for">具身智能</span><br><span data-en="product managers">产品经理</span></h1>
+<div class="bot-head"><div class="code"><a class="practice-jump" href="#rehearsal"><span data-en="Robotics · Run a review">具身智能 · 做一次验收</span> <span aria-hidden="true">↓</span></a></div>
+<h1 id="exercise-start" tabindex="-1"><span data-en="Robotics for">具身智能</span><br><span data-en="product managers">产品经理</span></h1>
 <p><span data-en="Start with a single warehouse pick. Choose a step to see what to ask and how to verify it.">从仓库里一次抓取开始。选一个环节，看产品经理该问什么、怎么验收。</span></p>
 <div class="picker "><button type="button" data-pick="see" aria-pressed="true"><span data-en="01 Sense">01 感知</span></button><button type="button" data-pick="plan" aria-pressed="false"><span data-en="02 Plan">02 规划</span></button><button type="button" data-pick="act" aria-pressed="false"><span data-en="03 Act">03 执行</span></button></div></div>
 <div class="diagram"><svg class="arm" viewBox="0 0 570 415" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
@@ -60,7 +60,78 @@ section{padding:58px 0;border-bottom:1px solid var(--line)}h2{font-size:28px;lin
 <g class="pin-act"><circle cx="357" cy="275" r="17" fill="#84fcda"/><text x="357" y="280">03</text></g></g>
 </svg><div class="code"><span>FIG. 01</span><span data-en="Illustrative model">教学示意图</span></div></div>
 <div class="questions" aria-live="polite"><div data-panel="see"><h2 data-en="Where is the box?">箱子在哪儿？</h2><p data-en="Mark camera blind spots. Design one test for occlusion and another for glare.">标出相机看不到的区域，给遮挡和反光各设计一组测试。</p><a class="" href="docs/04-body-and-sensors.html"><span data-en="Body and sensors">本体与传感器</span><span aria-hidden="true"> ↗</span></a></div><div data-panel="plan" hidden><h2 data-en="What should it pick first?">先拿哪一件？</h2><p data-en="Break picking into steps and specify what should happen when an item is missing.">把拣选任务拆成步骤，说明目标缺失时该如何处理。</p><a class="" href="docs/05-robot-intelligence.html"><span data-en="Robot intelligence">机器人智能</span><span aria-hidden="true"> ↗</span></a></div><div data-panel="act" hidden><h2 data-en="What counts as a good pick?">怎样才算成功？</h2><p data-en="Define a successful pick, placement and damage check. Count every manual intervention.">定义抓取、放置和损伤的判定标准，记录人工介入次数。</p><a class="" href="docs/10-metrics-and-acceptance.html"><span data-en="Acceptance criteria">指标与验收</span><span aria-hidden="true"> ↗</span></a></div></div>
-<div class="links"><a class="go" href="docs/00-start-here.html"><span data-en="Start here">从零开始</span><span aria-hidden="true"> ↗</span></a><a class="" href="assets/embodied-ai-product-manager-playbook.pdf"><span data-en="Read PDF">阅读 PDF</span><span aria-hidden="true"> ↗</span></a><button type="button" class="pass" data-pass><svg viewBox="0 0 24 24" width="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14l6-6M14 13l3-3a4 4 0 1 0-6-6L8 7M10 11l-3 3a4 4 0 1 0 6 6l3-3"/></svg><span data-en="Share module">分享模块</span></button></div></div></section><section id="roles"><div class="wrap"><h2>同一台机器人，五种产品岗位</h2><p class="lead">“机器人产品经理”不是一个单一岗位。不同团队可能需要你负责本体、具身大脑、数据平台、行业方案或开发者生态。</p>
+<div class="links"><a class="go" href="docs/00-start-here.html"><span data-en="Start here">从零开始</span><span aria-hidden="true"> ↗</span></a><a class="" href="assets/embodied-ai-product-manager-playbook.pdf"><span data-en="Read PDF">阅读 PDF</span><span aria-hidden="true"> ↗</span></a><button type="button" class="pass" data-pass><svg viewBox="0 0 24 24" width="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14l6-6M14 13l3-3a4 4 0 1 0-6-6L8 7M10 11l-3 3a4 4 0 1 0 6 6l3-3"/></svg><span data-en="Share module">分享模块</span></button></div></div></section>
+<section id="rehearsal" class="rehearse station" aria-labelledby="case-question" tabindex="-1">
+  <div class="review-grid">
+    <div class="case-heading">
+      <div class="review-label"><i aria-hidden="true"></i><span data-en="STATION 01 / ACCEPTANCE">工作站 01 / 产品验收</span></div>
+      <div id="case-context"></div>
+      <p id="case-received" hidden><span data-en="You opened a shared exercise. The setup is the same. The answer is yours.">你打开了别人分享的练习。题目相同，答案由你选择。</span></p>
+      <p id="case-invalid" role="status" hidden><span data-en="Some settings are missing or expired. Check the example above and choose again.">部分设置缺失或已失效。请核对上方示例，再重新选择。</span></p>
+      <h2 id="case-question"><span data-en="Robotics product review">具身智能产品验收练习</span></h2>
+      <a class="adjust" href="#exercise-start"><span data-en="Edit the example">返回调整示例</span> ↑</a>
+    </div>
+    <div class="case-body">
+      <noscript>练习需要浏览器启用 JavaScript。下方指南仍可阅读。<br>Enable JavaScript for practice or keep reading the guide below.</noscript>
+      <div id="case-choices" hidden role="group" aria-labelledby="case-question">
+        <button type="button" data-answer="0" aria-pressed="false"><b aria-hidden="true">A</b><span></span></button>
+        <button type="button" data-answer="1" aria-pressed="false"><b aria-hidden="true">B</b><span></span></button>
+      </div>
+      <p id="case-cue" hidden><span data-en="Pick an answer for an explanation and a free debrief.">选一项查看理由，免费保存复盘。</span></p>
+      <div id="case-outcome" hidden>
+        <div id="review-detail" tabindex="-1">
+          <strong id="case-mark"></strong>
+          <p id="case-why"></p>
+          <p><b><span data-en="Try this">接下来</span></b> <span id="case-next"></span></p>
+        </div>
+        <div class="result-tools">
+          <button type="button" id="save-review"><span data-en="Download notes">下载复盘 TXT</span></button>
+          <button type="button" id="send-review"><span data-en="Copy exercise link">复制练习链接</span></button>
+        </div>
+        <p id="share-safe"><span data-en="Only the example settings travel with the link. Your answer and notes stay private.">链接仅含示例设置，不含你的答案或咨询内容。</span></p>
+        <p id="case-status" role="status"></p>
+        <div class="coaching-line">
+          <p><span data-en="Want to turn this exercise into an interview story?">想把这次练习讲成自己的面试案例？</span></p>
+          <button type="button" id="open-brief"><span data-en="Prepare a coaching brief">准备求职咨询提纲</span> →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<aside id="worked-example" aria-labelledby="worked-question">
+<div><p class="note-topic"><span data-en="Robotics PM · Acceptance planning">机器人产品 · 验收设计</span></p>
+<h2 id="worked-question"><span data-en="Does success after a retry count as first-pass success?">机器人重试后成功，首次成功率怎么算？</span></h2>
+<p class="note-answer"><span data-en="Count all final successes in the overall rate. Only successes without retries or human help qualify on the first pass. With 8 successes in 10 valid tasks, 2 after retries and no other interventions, the rates are 80% and 60%.">总成功率计入最终达标的任务，首次成功只计无重试、无人工介入的成功。假设 10 次有效任务里 8 次达标，其中 2 次靠重试才成功，其余都没有人工介入，总成功率是 80%，首次成功率是 60%。</span></p>
+<div class="note-links"><a href="for-agents.html"><span data-en="Review steps and sources">查看步骤与来源</span> ↗</a><a href="task.json"><span data-en="Read-only JSON sample">只读示例 JSON</span></a><a href="llms.txt"><span data-en="AI reading guide">AI 阅读导引</span></a></div></div>
+</aside>
+<dialog id="coaching" class="station" aria-labelledby="brief-title" aria-describedby="brief-intro">
+  <div class="sheet-body">
+    <div class="sheet-top"><span>ANDY / <span data-en="CAREER COACHING">求职咨询</span></span><button type="button" id="close-brief"><span data-en="Close">关闭</span> ×</button></div>
+    <h2 id="brief-title"><span data-en="What would you like to ask?">先整理你想问的问题</span></h2>
+    <p id="brief-intro"><span data-en="Optional paid coaching covers project storytelling and mock interviews. Confirm scope, fees and timing separately. Practice and downloads stay free.">可付费请导师帮你梳理项目经历或准备模拟面试。服务范围、费用与时间需另行确认。练习和下载一直免费。</span></p>
+    <div class="brief-topic"><span data-en="Presenting a robotics acceptance case in a PM interview">把机器人验收案例讲给产品面试官</span></div>
+    <form id="brief-form" novalidate>
+      <label for="brief-goal"><span data-en="What would you like to improve?">你想改进什么？</span></label>
+      <select id="brief-goal"><option value="resume" data-en="A project on my résumé">简历中的项目经历</option><option value="practice" data-en="Mock interview and feedback">模拟面试与反馈</option></select>
+      <label for="brief-question"><span data-en="Target role and one question">目标岗位和一个具体问题</span></label>
+      <p id="brief-hint"><span data-en="Use 6–180 characters. Omit names, phone numbers, IDs and confidential information.">6 至 180 个字符。请勿填姓名、电话、证件号或公司机密。</span></p>
+      <textarea id="brief-question" rows="3" required maxlength="180" aria-describedby="brief-hint brief-error" autocomplete="off"></textarea>
+      <p id="brief-error" role="alert"></p>
+      <button class="brief-go" type="submit"><span data-en="Preview brief">预览提纲</span></button>
+    </form>
+    <div id="brief-output" hidden>
+      <label for="brief-preview"><span data-en="Coaching brief · Not sent">咨询提纲 · 尚未发送</span></label>
+      <textarea id="brief-preview" rows="6" readonly></textarea>
+      <button class="brief-go" type="button" id="copy-brief"><span data-en="Copy brief">复制提纲</span></button>
+    </div>
+    <div class="brief-reach"><button type="button" id="brief-contact"><span data-en="Copy WeChat ID">复制微信号</span> <b>AIPMAndy</b></button>
+      <a href="https://metaver.vip/services" target="_blank" rel="noopener noreferrer"><span data-en="See coaching services">查看服务说明</span> ↗</a>
+    </div>
+    <p id="brief-update" role="status"></p>
+    <p class="private-note"><span data-en="Send the brief to Andy yourself if you want a consultation. This page sends nothing and takes no payment. Closing clears the draft.">如需咨询，请自行将提纲发给 Andy。本站不发送、不收款，关闭窗口即清空草稿。</span></p>
+  </div>
+</dialog>
+<section id="roles"><div class="wrap"><h2>同一台机器人，五种产品岗位</h2><p class="lead">“机器人产品经理”不是一个单一岗位。不同团队可能需要你负责本体、具身大脑、数据平台、行业方案或开发者生态。</p>
 <div class="grid">
 <div class="card"><span class="tag">硬件与本体</span><h3>机器人本体产品经理</h3><p>机械结构、关节、传感器、算力、成本、可靠性与量产。</p></div>
 <div class="card"><span class="tag">AI 与模型</span><h3>具身大脑产品经理</h3><p>感知、任务规划、操作能力、VLA、技能库、模型评测。</p></div>

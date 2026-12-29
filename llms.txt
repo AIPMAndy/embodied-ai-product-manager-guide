@@ -9,12 +9,26 @@
 - 语言：中文（zh-CN）
 - 最近更新：2026-11-16
 
+## 只读示例 · 机器人产品 · 验收设计
+
+- [问题与答案](https://aipmandy.github.io/embodied-ai-product-manager-guide/for-agents.html#answer) 机器人重试后成功，首次成功率怎么算？
+- [演算说明与来源](https://aipmandy.github.io/embodied-ai-product-manager-guide/for-agents.md)
+- [输入、预期输出与错误样例](https://aipmandy.github.io/embodied-ai-product-manager-guide/task.json)
+
+总成功率计入最终达标的任务，首次成功只计无重试、无人工介入的成功。假设 10 次有效任务里 8 次达标，其中 2 次靠重试才成功，其余都没有人工介入，总成功率是 80%，首次成功率是 60%。
+
+依据手册第 10 章的指标定义构造算例，未测试实体机器人。2026-11-16 版岗位样本仅供理解职责，招聘状态需另查。 示例复核日期为 2026-12-29。按静态文件阅读，无需登录或提交数据。原文缺失时请说明缺口，不要补造结论。
+
+## 复核路径
+
+- [第 10 章 · 指标与验收](https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/10-metrics-and-acceptance.html)
+- [失败复盘表](https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/failure-review.html)
+- [岗位匹配表](https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/job-fit-scorecard.html)
+- [岗位样本与时间范围](https://aipmandy.github.io/embodied-ai-product-manager-guide/sources/market-jd-snapshot.html)
+
 ## 这是什么
 
-在线学习网站https://aipmandy.github.io/embodied-ai-product-manager-guide/ · 完整 PDFassets/embodied-ai-product-manager-playbook.pdf · 学习路线docs/00-start-here.md · 实战模板templates/
-!Contenthttps://img.shields.io/badge/Content-CC%20BY%204.0-blue
-!Codehttps://img.shields.io/badge/Code-MIT-green
-!Languagehttps://img.shields.io/badge/Language-%E4%B8%AD%E6%96%87-orange
+[在线学习网站](https://aipmandy.github.io/embodied-ai-product-manager-guide/) · [完整 PDF](https://aipmandy.github.io/embodied-ai-product-manager-guide/assets/embodied-ai-product-manager-playbook.pdf) · [学习路线](https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/00-start-here.html) · [失败复盘表](https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/failure-review.html)
 
 ## 主要页面
 

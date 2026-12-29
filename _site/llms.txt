@@ -1,0 +1,63 @@
+# 具身智能产品经理保姆级攻略
+
+> 具身智能产品经理保姆级攻略：从看懂机器人到定义产品、验证能力、做出作品集（中文开源手册）｜Embodied AI Product Manager Playbook
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/embodied-ai-product-manager-guide
+- 在线地址：https://aipmandy.github.io/embodied-ai-product-manager-guide/
+- 许可：代码 MIT / 内容 CC BY 4.0
+- 语言：中文（zh-CN）
+- 最近更新：2026-11-16
+
+## 只读示例 · 机器人产品 · 验收设计
+
+- [问题与答案](https://aipmandy.github.io/embodied-ai-product-manager-guide/for-agents.html#answer) 机器人重试后成功，首次成功率怎么算？
+- [演算说明与来源](https://aipmandy.github.io/embodied-ai-product-manager-guide/for-agents.md)
+- [输入、预期输出与错误样例](https://aipmandy.github.io/embodied-ai-product-manager-guide/task.json)
+
+总成功率计入最终达标的任务，首次成功只计无重试、无人工介入的成功。假设 10 次有效任务里 8 次达标，其中 2 次靠重试才成功，其余都没有人工介入，总成功率是 80%，首次成功率是 60%。
+
+依据手册第 10 章的指标定义构造算例，未测试实体机器人。2026-11-16 版岗位样本仅供理解职责，招聘状态需另查。 示例复核日期为 2026-12-29。按静态文件阅读，无需登录或提交数据。原文缺失时请说明缺口，不要补造结论。
+
+## 复核路径
+
+- [第 10 章 · 指标与验收](https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/10-metrics-and-acceptance.html)
+- [失败复盘表](https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/failure-review.html)
+- [岗位匹配表](https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/job-fit-scorecard.html)
+- [岗位样本与时间范围](https://aipmandy.github.io/embodied-ai-product-manager-guide/sources/market-jd-snapshot.html)
+
+## 这是什么
+
+[在线学习网站](https://aipmandy.github.io/embodied-ai-product-manager-guide/) · [完整 PDF](https://aipmandy.github.io/embodied-ai-product-manager-guide/assets/embodied-ai-product-manager-playbook.pdf) · [学习路线](https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/00-start-here.html) · [失败复盘表](https://aipmandy.github.io/embodied-ai-product-manager-guide/templates/failure-review.html)
+
+## 主要页面
+
+- [具身智能产品经理保姆级攻略｜AI酋长Andy](https://aipmandy.github.io/embodied-ai-product-manager-guide/)
+
+## 内容目录
+
+- 这不是机器人百科
+- 你能得到什么
+- 先选岗位方向
+- 30 天学习路线
+- 没有实体机器人，怎么练？
+- 学习目录
+- 项目原则
+- 关于作者与交流
+- License
+
+## 关键事实
+
+- 名称：具身智能产品经理保姆级攻略
+- 类型：中文开源项目
+- 许可：代码 MIT / 内容 CC BY 4.0
+- 语言：中文
+- 最近更新：2026-11-16
+- 仓库：https://github.com/AIPMAndy/embodied-ai-product-manager-guide
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://aipmandy.github.io/embodied-ai-product-manager-guide/llms.txt)

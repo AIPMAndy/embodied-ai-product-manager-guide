@@ -1,0 +1,53 @@
+{
+  "id": "robot-acceptance",
+  "language": "zh-CN",
+  "mode": "read-only",
+  "reviewed": "2026-12-29",
+  "audience": "机器人产品 · 验收设计",
+  "question": "机器人重试后成功，首次成功率怎么算？",
+  "answer": "总成功率计入最终达标的任务，首次成功只计无重试、无人工介入的成功。假设 10 次有效任务里 8 次达标，其中 2 次靠重试才成功，其余都没有人工介入，总成功率是 80%，首次成功率是 60%。",
+  "scope": "依据手册第 10 章的指标定义构造算例，未测试实体机器人。2026-11-16 版岗位样本仅供理解职责，招聘状态需另查。",
+  "procedure": "任务按最终状态分类。成功但依赖重试或人工的任务按并集计一次。从成功数中扣除这些任务，两种比率的分母都是有效任务数。",
+  "input": {
+    "valid_tasks": 10,
+    "successes": 8,
+    "successes_with_retry_or_help": 2
+  },
+  "expected_output": {
+    "success_pct": 80,
+    "first_pass_pct": 60
+  },
+  "invalid_example": {
+    "input": {
+      "valid_tasks": 10,
+      "successes": 8,
+      "successes_with_retry_or_help": 9
+    },
+    "error": "inconsistent_trials",
+    "recovery": "有效任务为零或重试及人工协助成功数超过总成功数时，先排除重复计数并复核任务日志。"
+  },
+  "next_step": "填一份失败复盘，补全测试场景、失败条件和人工接管记录，再讨论验收门槛。",
+  "sources": [
+    {
+      "title": "第 10 章 · 指标与验收",
+      "href": "docs/10-metrics-and-acceptance.html"
+    },
+    {
+      "title": "失败复盘表",
+      "href": "templates/failure-review.html"
+    },
+    {
+      "title": "岗位匹配表",
+      "href": "templates/job-fit-scorecard.html"
+    },
+    {
+      "title": "岗位样本与时间范围",
+      "href": "sources/market-jd-snapshot.html"
+    }
+  ],
+  "page": "for-agents.html#answer",
+  "source_format": "for-agents.md",
+  "guide": "index.html",
+  "canonical": "https://aipmandy.github.io/embodied-ai-product-manager-guide/for-agents.html",
+  "notes": "相对链接从本文件所在目录解析。只读取和计算，缺失或冲突时停止推断。示例文件不接受提交。"
+}

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10｜指标与验收：不要只看演示视频 · 具身智能产品课</title>
+<meta name="description" content="10｜指标与验收：不要只看演示视频 · 具身智能产品经理开源手册，配套课程和实战模板。">
+<link rel="canonical" href="https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/10-metrics-and-acceptance.html">
+<meta property="og:type" content="article"><meta property="og:title" content="10｜指标与验收：不要只看演示视频">
+<meta property="og:description" content="具身智能产品经理开源手册 · Andy">
+<meta property="og:url" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/docs/10-metrics-and-acceptance.html">
+<meta property="og:image" content="https://aipmandy.github.io/embodied-ai-product-manager-guide/assets/social-preview.png">
+<link rel="stylesheet" href="../assets/field.css"><script src="../assets/field.js" defer></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ee;color:#172524;font:17px/1.9 "Avenir Next","PingFang SC",sans-serif}main{width:min(770px,89%);margin:45px auto 80px}article{overflow-wrap:anywhere}article a,main a{color:#874114;text-underline-offset:4px}
+article h1{font-size:clamp(30px,4vw,50px);line-height:1.3;letter-spacing:-.04em}article h2{border-top:1px solid #bec9c1;padding-top:28px;margin-top:46px;font-size:25px;line-height:1.4}article h3{line-height:1.5}article pre{white-space:pre-wrap;padding:18px;background:#172524;color:#f5f5ee}article table{display:block;max-width:100%;overflow:auto;font-size:15px;border-collapse:collapse;background:white}th,td{border:1px solid #c9d8d2;min-width:110px;padding:9px}main nav{font-size:15px;display:flex;gap:16px;justify-content:space-between;border-bottom:1px solid #b8c7c4;padding-block:18px}article img{max-width:100%}.byline{width:100%}
+</style></head>
+<body><a class="jump" href="#reading">跳到正文</a><header id="deskbar"><div class="bar-line"><a class="wordmark" href="../index.html"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M8 4l9 5v5"/></svg><span data-en="Robotics PM">具身智能产品课</span></a>
+<nav id="route-menu" aria-label="主导航"><a href="../index.html#roles"><span data-en="Roles">选岗位</span></a><a href="../index.html#system"><span data-en="Systems">看架构</span></a><a href="../index.html#roadmap"><span data-en="30 days">30 天路线</span></a><a href="../index.html#modules"><span data-en="Lessons">课程</span></a><a href="../index.html#templates"><span data-en="Templates">实战模板</span></a></nav>
+<div class="bar-tools"><button type="button" class="locale" lang="en" data-locale>EN</button><button type="button" data-id class="wechat"><span data-en="WeChat">微信</span> <b>AIPMAndy</b><svg width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" fill="none" aria-hidden="true"><rect x="6" y="5" width="8" height="9" rx="1.4"/><path d="M4 11H2V2h8v1"/></svg></button>
+<button class="drawer toggle" aria-controls="route-menu" aria-expanded="false" aria-label="菜单" type="button"><svg width="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 6h18M1 14h18"/></svg></button></div></div></header>
+<main><nav><a href="../index.html#modules" data-en="← All lessons">← 全部课程</a><span data-en="Chinese source chapter">中文原文</span></nav>
+<article id="reading" lang="zh-CN" data-source-text><h1>10｜指标与验收：不要只看演示视频</h1>
+<h2>指标体系</h2>
+<h3>任务结果</h3>
+<ul>
+<li>任务成功率：满足全部成功条件的任务数 / 有效测试任务总数。</li>
+<li>首次成功率：无重试、无人工介入即成功的任务数 / 有效任务总数。</li>
+<li>部分完成率：完成部分子任务但未达到最终目标的任务比例。</li>
+<li>失败类型分布：感知、规划、控制、硬件、通信、环境、操作等原因占比。</li>
+</ul>
+<h3>效率与稳定性</h3>
+<ul>
+<li>单次任务耗时：建议报告 P50、P90 或 P95，而不只报告平均值。</li>
+<li>吞吐量：单位时间内完成的合格任务数。</li>
+<li>人工介入率：需要人工接管的任务数 / 总任务数。</li>
+<li>恢复成功率：可恢复故障后成功恢复次数 / 可恢复故障次数。</li>
+<li>运行可用率：可用运行时间 / 计划服务时间。</li>
+<li>MTBF：平均故障间隔时间；MTTR：平均修复时间。必须明确统计口径。</li>
+</ul>
+<h3>安全与商业</h3>
+<p>安全停机次数、危险接近或碰撞事件、保护区域触发次数、急停响应验证、未遂事件；以及单次成功任务成本、每班次有效产出、人工介入成本、部署与集成成本、维护成本、投资回收期。</p>
+<p>安全不能只看“事故数为零”，还要主动记录危险场景、保护动作和未遂事件。</p>
+<h2>验收必须写清楚六件事</h2>
+<ol>
+<li>测试对象：哪台机器人、哪版软件、哪套模型、哪种工具。</li>
+<li>测试场景：环境、物体、光照、布局、人员条件。</li>
+<li>测试任务：输入、步骤、成功状态。</li>
+<li>测试次数：样本数量、重复规则、无效样本如何处理。</li>
+<li>通过标准：阈值、置信范围或业务要求。</li>
+<li>失败处理：停机、重试、人工接管、记录和回滚。</li>
+</ol>
+<h2>示例验收表</h2>
+<table>
+<thead>
+<tr>
+<th>测试项</th>
+<th>测试方法</th>
+<th>记录内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>目标识别</td>
+<td>不同位置和遮挡下重复测试</td>
+<td>正确识别、漏检、误检</td>
+</tr>
+<tr>
+<td>抓取成功</td>
+<td>不同物体姿态和材质</td>
+<td>成功、滑落、夹空</td>
+</tr>
+<tr>
+<td>放置成功</td>
+<td>不同目标位置</td>
+<td>位置误差、碰撞、掉落</td>
+</tr>
+<tr>
+<td>任务耗时</td>
+<td>记录每次开始和结束时间</td>
+<td>P50、P95</td>
+</tr>
+<tr>
+<td>人工介入</td>
+<td>记录每次接管原因</td>
+<td>介入率、原因分布</td>
+</tr>
+<tr>
+<td>安全响应</td>
+<td>按安全测试规程触发保护条件</td>
+<td>响应、停止状态、复位流程</td>
+</tr>
+</tbody></table>
+<p>测试样本和阈值要由项目风险、客户要求和统计设计确定。上表不是通用合格标准。</p>
+<h2>常见坑</h2>
+<ul>
+<li>分母不一致：只统计成功案例，不统计失败任务。</li>
+<li>测试集被训练数据污染。</li>
+<li>把仿真成绩当作实机成绩。</li>
+<li>把峰值速度当成长期节拍。</li>
+<li>不记录人工接管和重试。</li>
+<li>只看模型准确率，不看最终任务结果。</li>
+<li>没有固定软件版本和测试环境，结果无法复现。</li>
+</ul>
+<p>用 <code>templates/evaluation-plan.md</code> 为一个任务写验收方案。要求别人不需要猜你说的“成功”是什么意思。</p>
+</article>
+<nav><a href="../index.html#templates" data-en="Templates">实战模板</a><a href="../assets/embodied-ai-product-manager-playbook.pdf" data-en="Read PDF ↗">阅读 PDF ↗</a></nav><div class="byline"><div><strong data-en="By Andy">作者 Andy</strong><button data-id type="button"><span data-en="Copy WeChat">复制微信</span> <b>AIPMAndy</b></button></div>
+<div><a href="https://metaver.vip/"><span data-en="Personal site">个人官网</span> ↗</a><a href="https://www.a6no1.cn/"><span data-en="Company site">公司官网</span> ↗</a><a href="https://github.com/AIPMAndy/embodied-ai-product-manager-guide">GitHub ↗</a></div></div>
+<div id="notice-line" aria-live="polite" role="status"></div>
+<dialog id="manual"><form method="dialog"><label><span></span><input type="text" readonly></label><button value="close"><span data-en="Close">关闭</span></button></form></dialog></main></body></html>
