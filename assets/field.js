@@ -107,7 +107,7 @@
   "研究介绍": "Research",
   "资料边界与作者": "Scope and author",
   "本项目从 AI 产品化和产品管理视角整理具身智能学习路径，不替代机器人研发、安全工程或法规专业人员的判断。教学示例不代表真实客户项目。": "This product guide uses teaching scenarios. For engineering, regulatory or safety decisions, work with qualified professionals.",
-  "AI 酋长 Andy": "Andy",
+  "AI酋长Andy": "Andy",
   "｜前腾讯、百度 AI 产品专家｜前大模型公司 VP｜AI 产品化与商业化实践者": " · Former AI product specialist and AI startup VP",
   "· 个人官网：": " · Personal site",
   "· 公司官网：": " · Company site",
