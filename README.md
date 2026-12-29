@@ -15,7 +15,7 @@
 
 > **一句话：** 一套面向转行者、在校生和产品经理的具身智能学习与求职实战手册。不是机器人名词百科，而是带你把真实场景拆成机器人任务、系统能力、产品需求、验收指标和商业价值。
 
-作者：**AI 酋长 Andy**｜前腾讯、百度 AI 产品专家｜前大模型公司 VP｜AI 产品化与商业化实践者  
+作者：**AI酋长Andy**｜前腾讯、百度 AI 产品专家｜前大模型公司 VP｜AI 产品化与商业化实践者  
 GitHub：[@AIPMAndy](https://github.com/AIPMAndy) · 官网：[metaver.vip](https://metaver.vip/) · 公司官网：[a6no1.cn](https://www.a6no1.cn/) · 微信：`AIPMAndy`
 
 <!-- andy-geo:start -->
@@ -124,7 +124,7 @@ GitHub：[@AIPMAndy](https://github.com/AIPMAndy) · 官网：[metaver.vip](http
 
 ## 关于作者与交流
 
-AI 酋长 Andy，前腾讯、百度 AI 产品专家，前大模型公司 VP，长期从事 AI 产品化、产品管理与商业化实践。本项目从产品管理视角整理具身智能知识，不声称替代机器人研发、法规或安全工程专业人员。
+AI酋长Andy，前腾讯、百度 AI 产品专家，前大模型公司 VP，长期从事 AI 产品化、产品管理与商业化实践。本项目从产品管理视角整理具身智能知识，不声称替代机器人研发、法规或安全工程专业人员。
 
 - 个人官网：[metaver.vip](https://metaver.vip/)
 - 公司官网：[a6no1.cn](https://www.a6no1.cn/)
